@@ -1,5 +1,10 @@
 # CHANGELOG
 
+## 3.5.2
+
+- 升级 iOS SDK 至 3.6.23
+- 升级 Android SDK 至 3.5.20
+
 ## 3.5.1
 
 - 调整NativeModules导出
