@@ -8,9 +8,9 @@ React Native的QQ登录插件, react-native版本需要0.40.0及以上
 
 SDK版本：
 
-Android：3.5.13.83
+Android：3.5.20
 
-iOS：3.5.17.4
+iOS：3.6.23
 
 ## 如何安装
 
